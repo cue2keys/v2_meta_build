@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Claude local files
+.claude/
+CLAUDE.md
+
+# agent / assistant local files
+AGENTS.md
+.agents/
+
+# editor / misc
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# temp / cache
+build/
+dist/
+tmp/
+temp/
+.cache/
+.work/
+.out/
+
+# logs
+*.log

@@ -1,0 +1,12 @@
+[submodule "v2_flatcc_schema"]
+	path = v2_flatcc_schema
+	url = git@github.com:cue2keys/v2_flatcc_schema.git
+[submodule "v2_qmk_fw"]
+	path = v2_qmk_fw
+	url = git@github.com:cue2keys/v2_qmk_fw.git
+[submodule "v2_module_fw"]
+	path = v2_module_fw
+	url = git@github.com:cue2keys/v2_module_fw.git
+[submodule "v2_web_app"]
+	path = v2_web_app
+	url = git@github.com:cue2keys/v2_web_app.git
