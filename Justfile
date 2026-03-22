@@ -22,10 +22,10 @@ build-ci target="qmk" keyboard="cue2keys" keymap="default" qmk_profile="debug" q
   ./scripts/build-local.sh --ci --target {{target}} --keyboard {{keyboard}} --keymap {{keymap}} --qmk-profile {{qmk_profile}} --qmk-action {{qmk_action}} {{ if qmk_clean == "true" { "--qmk-clean" } else { "" } }}
 
 qmk-flash keyboard="cue2keys" keymap="default":
-  just build-local qmk {{keyboard}} {{keymap}} flash
+  just build-local qmk {{keyboard}} {{keymap}} debug flash
 
 qmk-flash-clean keyboard="cue2keys" keymap="default":
-  just build-local qmk {{keyboard}} {{keymap}} flash true
+  just build-local qmk {{keyboard}} {{keymap}} debug flash true
 
 release-manifest version:
   ./scripts/generate-manifest.sh --mode release --version {{version}} --artifacts-dir .out/release
